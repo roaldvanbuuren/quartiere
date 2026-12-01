@@ -522,3 +522,10 @@ nav.q-nav-architectural .links a{font-family:Manrope,sans-serif;font-weight:600;
 
 .cap-head#capability{margin-top:76px}
 @media(max-width:600px){.cap-head#capability{margin-top:48px}}
+
+
+/* Give the capacity section its own blue field, including its mosaic image. */
+.capacity-panel{background:var(--blue);color:var(--paper);margin-top:78px;padding:56px 0 66px}
+.capacity-panel .manifesto-capacity{margin:0 auto;padding-top:0;border-top:0}
+.capacity-panel .manifesto-capacity+.container{margin-top:22px}
+@media(max-width:900px){.capacity-panel{margin-top:52px;padding:42px 0 50px}.capacity-panel .manifesto-capacity{margin:0 auto}}
