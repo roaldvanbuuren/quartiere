@@ -454,7 +454,7 @@ nav.q-nav-architectural .links a{font-family:Manrope,sans-serif;font-weight:600;
 .q-material-image{overflow:hidden;min-height:270px}.q-material-image img{width:100%;height:100%;object-fit:cover;filter:saturate(.72) sepia(.12);mix-blend-mode:multiply}
 .q-material-caption{padding:38px 40px;background:rgba(238,229,212,.58);display:flex;flex-direction:column;justify-content:flex-end}.q-material-caption span{font-family:Manrope,sans-serif;font-weight:600;font-size:12px;letter-spacing:0}.q-material-caption p{font-family:var(--serif);font-size:28px;line-height:1.08;margin:12px 0 0}
 .q-service-overhaul{display:grid;grid-template-columns:57% 43%;min-height:760px;background:var(--ink);color:var(--paper);margin:0;position:relative}
-.q-service-image{position:relative;min-height:760px;background-image:linear-gradient(90deg,rgba(23,35,31,.08),rgba(23,35,31,.35)),url("solis-landscape-dusk.webp");background-size:cover;background-position:center;filter:saturate(.62) sepia(.18)}
+.q-service-image{position:relative;min-height:760px;background-image:linear-gradient(90deg,rgba(23,35,31,.08),rgba(23,35,31,.35)),url("mosaic-service.webp");background-size:cover;background-position:center;filter:saturate(.62) sepia(.18)}
 .q-service-image:after,.q-service-image::after{content:none!important;display:none!important;border:0!important}
 .q-image-rule{display:none!important}
 .q-service-copy{padding:82px 8vw 70px 72px;display:flex;flex-direction:column;justify-content:center;border-left:1px solid rgba(238,229,212,.2)}
