@@ -54,11 +54,11 @@ a {
 .contact-page-hero-bg {
   position:absolute;
   inset:0;
-  background-image:url('solis-landscape-dusk.webp');
-  background-size:contain;
+  background-image:url('solis-hero-contact.png');
+  background-size:cover;
   background-repeat:no-repeat;
   background-position:center center;
-  background-color:#183f5c;
+  background-color:#17231f;
   filter:saturate(.86)
 }
 

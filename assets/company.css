@@ -586,7 +586,7 @@ a {
 .company-hero-bg {
   position:absolute;
   inset:0;
-  background-image:url('solis-landscape-sunset.webp');
+  background-image:url('solis-hero-company.png');
   background-size:cover;
   background-position:center center;
   filter:saturate(.86)
@@ -634,9 +634,9 @@ a {
 }
 
 .company-hero-bg {
-  background-size:contain;
+  background-size:cover;
   background-repeat:no-repeat;
-  background-color:#183f5c
+  background-color:#17231f
 }
 
 .company-hero-content {
