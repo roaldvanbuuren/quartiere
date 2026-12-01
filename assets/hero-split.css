@@ -102,5 +102,5 @@
 
 }
 
-/* What we do: keep the temple and crane in frame */
-.hs-media img[src*="what-we-do-hero"]{object-position:82% center}
+/* Keep landscape horizons centered in the split hero */
+.hs-media img[src*="solis-landscape"]{object-position:50% center}
